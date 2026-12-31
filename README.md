@@ -2,7 +2,7 @@
 
 微信风格的 API 模型聊天软件。填上接口地址和密钥，就能自动检测模型，点选即可切换模型聊天。
 
-使用视频见 [Release 附件](https://github.com/mayczhangl/api-interface/releases/tag/v1.0)，下载后观看。
+应用截图见 [Release 附件](https://github.com/mayczhangl/api-interface/releases/tag/v1.0)。
 
 ## 软件介绍
 
